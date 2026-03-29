@@ -1,4 +1,4 @@
-## 🔑 Default Key Bindings Reference
+## 🔑 Default Key Binds Reference
 
 | Bending Form | Default Key | Notes |
 |---|---|---|

@@ -14,4 +14,4 @@
 
 ### Air Step
 **Description**: Dash in any direction wrapped in protective air currents that prevent fall damage.
-- **Form Path**: `STEP` → Move with `W/A/S/D** or `Space`
+- **Form Path**: `STEP` → Move with `W/A/S/D` or `Space`

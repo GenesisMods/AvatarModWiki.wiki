@@ -8,9 +8,9 @@ NOTES:
 - By default, the bending selection keybind is set to tab `TAB` (relevant only to Earthbending atm)
 
 
-## ⚙️ Advanced: Dash Movement (STEP Skills)
+## Dash Movement (STEP Skills)
 
-All elements have a **STEP** skill for dashing movement. After pressing the STEP key, you can move in different directions:
+All elements have a **STEP** skill for dashing movement.
 
 | Direction | Key | Result |
 |---|---|---|
@@ -21,25 +21,18 @@ All elements have a **STEP** skill for dashing movement. After pressing the STEP
 | Up | **Space** | Upward dash with extra height |
 | Down | **G** (while mid-air) | Fall faster downward |
 
-**All STEP skills grant immunity to fall damage for their duration!**
+**All dash skills grant immunity to fall damage for their duration!**
 
 ---
 
 ## 🎮 Quick Tips
 
 1. **Becoming a Bender**: Press **Period (.)** to toggle bending and select your element
-2. **Target Selection**: Press **Tab** to cycle through targets (for certain skills)
+2. **Target Selection**: Press **Tab** while looking at blocks or entities to select them to bend (for certain skills)
 3. **Multiple Keys**: Some skills require chaining two form inputs in sequence
-4. **Resources**: Water and Earth skills may require setting up resources first (Water Ring, held blocks)
-5. **Cooldowns**: Most skills have cooldown periods—check mod settings for exact timings
-6. **Damage Values**: Different skills scale differently; Fire > Damage, Water > Control, Earth > Defense, Air > Mobility
+4. **Resources**: Water and Earth skills may require setting up resources first (Water Ring, Earth Block)
+5. **Collisions**: Different skills interact differently with different elements
 
 ---
-
-## 📚 Reference
-
-For full implementation details, see the source code at:
-- **Elements**: `com.amuzil.av3.bending.element.*`
-- **Key Bindings**: `com.amuzil.av3.input.KeyBindings`
 
 All skills are inspired by the **Avatar: The Last Airbender** TV series!

@@ -72,7 +72,7 @@ To execute a skill, **hold or press** the corresponding Bending Form key while p
 
 ---
 
-## 🌍 EARTHBENDING SKILLS
+## 🪨 EARTHBENDING SKILLS
 
 ### Earth Block
 **Description**: Raise earth blocks from the ground to form a defensive structure. Can hold up to 3 blocks at once.

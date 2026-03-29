@@ -23,7 +23,7 @@ Type `/avatar` with no arguments to see available options:
 
 **Parameters:**
 - `<element>`: air, water, earth, fire
-- `<target>` (optional): Target player (defaults to self)
+- `[target]` (optional): Target player (defaults to self)
 
 **Example:**
 ```

@@ -16,7 +16,7 @@ To execute a skill, **hold or press** the corresponding Bending Form key while p
 
 ---
 
-### Dash Movement (STEP Skills)
+## Dash Movement (STEP Skills)
 
 All elements have a **STEP** skill for dashing movement.
 

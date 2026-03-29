@@ -1,3 +1,5 @@
+A Bending Form is what the player executes which are mapped to keyboard / mouse.
+
 ## Default Key Binds Reference
 
 | Bending Form | Default Key | Notes |

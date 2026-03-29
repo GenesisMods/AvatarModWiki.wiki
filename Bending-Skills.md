@@ -1,4 +1,4 @@
-# Bending Skills Quick Guide
+# Bending Skills Guide
 
 A Bending Skill is what the player actually executes in order to bend the elements using Bending Form(s).
 To execute a skill, **hold or press** the corresponding Bending Form key while playing as a Bender with the activated element.

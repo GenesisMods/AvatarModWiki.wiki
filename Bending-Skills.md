@@ -19,7 +19,7 @@ To execute a skill, **hold or press** the corresponding Bending Form key while p
 
 ## Bending Elements Guide
 
-- [🔥 Firebending](https://github.com/MorpheTech/AvatarModWiki/wiki/Firebending)
+- [💨 Airbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Airbending)
 - [💧 Waterbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Waterbending)
 - [🪨 Earthbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Earthbending)
-- [💨 Airbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Airbending)
+- [🔥 Firebending](https://github.com/MorpheTech/AvatarModWiki/wiki/Firebending)

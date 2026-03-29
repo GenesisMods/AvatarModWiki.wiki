@@ -17,6 +17,6 @@
 | **COMBINE** | `B` | Combine form |
 | **ARC** | `Left Ctrl` | Arc trajectory form |
 | **SHAPE** | `Left Alt` | Shape manipulation form |
-| **STEP** | Various | Dash/step with directional keys (W/A/S/D/Space) |
+| **STEP** | Double Tap | Dash/step with directional keys (W/A/S/D/Space) |
 
 ---

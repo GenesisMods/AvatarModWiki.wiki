@@ -3,7 +3,7 @@ By selecting one of the 4 elemental nation symbols you will be given the element
 
 Pressing the keybind again will now toggle bending mode on and off, enabling and disabling the HUD in the process.
 
-*Note: By default, the bending selection keybind is set to tab `TAB` (relevant only to Earthbending atm)*
+*Note: By default, the bending selection keybind is set to the `TAB` key (relevant only to Earthbending atm)*
 
 ---
 

@@ -18,7 +18,7 @@ All elements have a **STEP** skill for dashing movement.
 | Backward | **S** | Dash backward |
 | Left | **A** | Dash left |
 | Right | **D** | Dash right |
-| Up | **Space** | Upward dash with extra height |
+| Up | **Space** | Double jump |
 | Down | **G** (while mid-air) | Fall faster downward |
 
 **All dash skills grant immunity to fall damage for their duration!**

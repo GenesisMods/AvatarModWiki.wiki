@@ -14,7 +14,7 @@ Type `/avatar` with no arguments to see available options:
 
 ---
 
-## Element Commands
+## Switch Element Commands
 
 ### Activate Element
 **Changes the player's active bending element.**

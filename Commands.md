@@ -1,4 +1,4 @@
-# ⚡ Avatar Commands Reference
+# Avatar Commands
 
 All commands are executed with `/avatar`
 

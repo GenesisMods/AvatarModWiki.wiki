@@ -1,6 +1,6 @@
 # ⚡ Avatar Commands Reference
 
-All commands use the base: `/avatar`
+All commands are executed with `/avatar`
 
 ## 📋 Quick Help
 

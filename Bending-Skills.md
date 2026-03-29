@@ -1,7 +1,5 @@
 # Bending Skills Quick Guide
 
----
-
 ## How to Use This Guide
 
 Each skill in this wiki shows:

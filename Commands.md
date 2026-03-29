@@ -26,5 +26,6 @@ Type `/avatar` with no arguments to see available options:
 - `<target>` (optional): Target player (defaults to self)
 
 **Example:**
-- ```
-/avatar activate fire```
+```
+/avatar activate fire
+```

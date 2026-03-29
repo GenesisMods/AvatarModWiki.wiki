@@ -16,3 +16,10 @@ Each skill below shows:
 To execute a skill, **hold or press** the corresponding Bending Form key while playing as a Bender with the activated element.
 
 ---
+
+## 🎯 Bending Elements Guide
+
+- [🔥 Firebending](https://github.com/MorpheTech/AvatarModWiki/wiki/Firebending)
+- [💧 Waterbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Waterbending)
+- [🪨 Earthbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Earthbending)
+- [💨 Airbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Airbending)

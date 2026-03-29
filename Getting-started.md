@@ -6,28 +6,6 @@ Pressing the keybind again will now toggle bending mode on and off, enabling and
 NOTES:
 - By default, the bending toggle keybind is set to . 
 
-
-I'll need to explore the bending element skills folder to create a comprehensive tutorial. Let me gather the necessary information from the repository.Now I need to get more detailed information about all the skills. Let me search for all skill files in each element folder.Now let me fetch the actual skill files to extract the BendingForm paths used by each skill:Now I have all the information needed to create a comprehensive Markdown tutorial. Let me compile it:
-
-# 🔥 Avatar: The Last Airbender Mod - Bending Skills Quick Guide
-
-A comprehensive tutorial for executing all Bending Skills from the **Avatar: The Last Airbender** inspired Minecraft NeoForge 1.21.1 mod.
-
----
-
-## 📖 How to Use This Guide
-
-Each skill below shows:
-- **Skill Name**: The official skill name
-- **Element**: The bending element (Fire, Water, Earth, Air)
-- **Description**: What the skill does
-- **Bending Form**: The primary form path required to execute
-- **Key Binding**: The default keyboard/mouse key
-
-To execute a skill, **hold or press** the corresponding Bending Form key while playing as a Bender with the required element.
-
----
-
 ## 🔥 FIREBENDING SKILLS
 
 ### Fire Strike

@@ -8,7 +8,6 @@ A comprehensive tutorial for executing all Bending Skills from the **Avatar: The
 
 Each skill below shows:
 - **Skill Name**: The official skill name
-- **Element**: The bending element (Fire, Water, Earth, Air)
 - **Description**: What the skill does
 - **Bending Form**: The primary form path required to execute
 - **Key Binding**: The default keyboard/mouse key

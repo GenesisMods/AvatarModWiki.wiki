@@ -8,7 +8,7 @@ NOTES:
 - By default, the bending selection keybind is set to tab `TAB` (relevant only to Earthbending atm)
 
 
-## Dash Movement (STEP Skills)
+### Dash Movement (STEP Skills)
 
 All elements have a **STEP** skill for dashing movement.
 
@@ -25,7 +25,7 @@ All elements have a **STEP** skill for dashing movement.
 
 ---
 
-## 🎮 Quick Tips
+### 🎮 Quick Tips
 
 1. **Becoming a Bender**: Press **Period (.)** to toggle bending and select your element
 2. **Target Selection**: Press **Tab** while looking at blocks or entities to select them to bend (for certain skills)

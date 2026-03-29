@@ -20,4 +20,4 @@
 | **STEP** | Double Tap | Dash/step with directional keys (W/A/S/D/Space) |
 
 ### Next Page
-[Bending Forms](https://github.com/MorpheTech/AvatarModWiki/wiki/Bending-Skills)
+[Bending Skills](https://github.com/MorpheTech/AvatarModWiki/wiki/Bending-Skills)

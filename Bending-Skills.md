@@ -103,7 +103,7 @@ To execute a skill, **hold or press** the corresponding Bending Form key while p
 
 ---
 
-## 🌬️ AIRBENDING SKILLS
+## 💨 AIRBENDING SKILLS
 
 ### Air Gust
 **Description**: Release a concentrated blast of air that damages and pushes enemies back.

@@ -35,3 +35,5 @@ All elements have a **STEP** skill for dashing movement.
 ---
 
 All skills are inspired by the **Avatar: The Last Airbender** TV series!
+
+[Next Page - Bending Forms](https://github.com/MorpheTech/AvatarModWiki/wiki/Bending-Forms)

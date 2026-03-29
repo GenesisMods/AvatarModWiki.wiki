@@ -5,16 +5,16 @@
 - **Form Path**: `STRIKE` → Press `Left Mouse Click`
 
 ### Fire Blast
-**Description**: Fire a larger, more powerful blast that travels with gravity. Perfect for mid-range combat.
-- **Form Path**: `COMPRESS` → Press or hold `C`
+**Description**: Fire a larger, more powerful blast that travels with gravity.
+- **Form Path**: `COMPRESS` → Press or hold `LAlt + C`
 
 ### Flame Stream
 **Description**: Continuously shoot fire projectiles for rapid succession attacks. Requires holding the keys.
-- **Form Path**: `EXPAND` + `BLOCK` → Press `X` then `Right Mouse Click`
+- **Form Path**: `EXPAND` + `BLOCK` → Press `LAlt + X` then hold `Right Mouse Click` after releasing `LAlt` (weird, I know)
 
 ### Blazing Rings
 **Description**: Create orbiting rings of fire around the caster that rotate and deal continuous damage.
-- **Form Path**: `ROTATE` → Press or hold `R`
+- **Form Path**: `ROTATE` → Press `LCtrl + R`
 
 ### Flame Step
 **Description**: Perform a dashing maneuver in any direction, surrounded by protective flames that nullify fall damage.

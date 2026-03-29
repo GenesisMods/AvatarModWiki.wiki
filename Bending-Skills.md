@@ -16,6 +16,23 @@ To execute a skill, **hold or press** the corresponding Bending Form key while p
 
 ---
 
+### Dash Movement (STEP Skills)
+
+All elements have a **STEP** skill for dashing movement.
+
+| Direction | Key | Result |
+|---|---|---|
+| Forward | **W** | Dash forward in your looking direction |
+| Backward | **S** | Dash backward |
+| Left | **A** | Dash left |
+| Right | **D** | Dash right |
+| Up | **Space** | Double jump |
+| Down | **G** (while mid-air) | Fall faster downward |
+
+*Note: All dash skills grant immunity to fall damage for their duration!*
+
+---
+
 ## Bending Elements Guide
 
 - [💨 Airbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Airbending)

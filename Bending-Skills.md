@@ -14,7 +14,7 @@ To execute a skill, **hold or press** the corresponding Bending Form key while p
 
 ---
 
-## Bending Elements Guide
+## Bending The Elements
 
 ## [💨 Airbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Airbending)
 ## [💧 Waterbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Waterbending)

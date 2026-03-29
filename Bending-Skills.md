@@ -3,8 +3,6 @@ To execute a skill, **hold or press** the corresponding Bending Form key combo w
 
 ---
 
-**Bending The Elements**
-
 ## [💨 Airbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Airbending)
 ## [💧 Waterbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Waterbending)
 ## [🪨 Earthbending](https://github.com/MorpheTech/AvatarModWiki/wiki/Earthbending)

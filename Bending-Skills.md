@@ -1,6 +1,4 @@
-# Avatar: Legend Reforged - Bending Skills Quick Guide
-
-A comprehensive tutorial for executing all Bending Skills for this mod.
+# Bending Skills Quick Guide
 
 ---
 

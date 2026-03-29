@@ -20,7 +20,7 @@ All elements have a **STEP** skill for dashing movement.
 | Up | **Space** | Double jump |
 | Down | **G** (while mid-air) | Fall faster downward |
 
-**All dash skills grant immunity to fall damage for their duration!**
+*Note: All dash skills grant immunity to fall damage for their duration!*
 
 ---
 
@@ -33,8 +33,6 @@ All elements have a **STEP** skill for dashing movement.
 5. **Collisions**: Different skills interact differently with different elements
 
 ---
-
-All skills are inspired by the **Avatar: The Last Airbender** TV series!
 
 ### Next Page
 [Bending Forms](https://github.com/MorpheTech/AvatarModWiki/wiki/Bending-Forms)

@@ -6,22 +6,6 @@ Pressing the keybind again will now toggle bending mode on and off, enabling and
 NOTES:
 - By default, the bending selection keybind is set to tab `TAB` (relevant only to Earthbending atm)
 
-
-### Dash Movement (STEP Skills)
-
-All elements have a **STEP** skill for dashing movement.
-
-| Direction | Key | Result |
-|---|---|---|
-| Forward | **W** | Dash forward in your looking direction |
-| Backward | **S** | Dash backward |
-| Left | **A** | Dash left |
-| Right | **D** | Dash right |
-| Up | **Space** | Double jump |
-| Down | **G** (while mid-air) | Fall faster downward |
-
-*Note: All dash skills grant immunity to fall damage for their duration!*
-
 ---
 
 ### 🎮 Quick Tips

@@ -1,5 +1,7 @@
 # Bending Skills Quick Guide
 
+A Bending Skill is what the player actually executes in order to bend the elements.
+
 ## How to Use This Guide
 
 Each skill in this wiki shows:

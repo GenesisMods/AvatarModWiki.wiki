@@ -1,12 +1,12 @@
-# Avatar: The Last Airbender Mod - Bending Skills Quick Guide
+# Avatar: Legend Reforged - Bending Skills Quick Guide
 
-A comprehensive tutorial for executing all Bending Skills from the **Avatar: The Last Airbender** inspired Minecraft NeoForge 1.21.1 mod.
+A comprehensive tutorial for executing all Bending Skills for this mod.
 
 ---
 
 ## How to Use This Guide
 
-Each skill below shows:
+Each skill in this wiki shows:
 - **Skill Name**: The official skill name
 - **Description**: What the skill does
 - **Bending Form**: The primary form path required to execute

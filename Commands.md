@@ -14,7 +14,7 @@ Type `/avatar` with no arguments to see available options:
 
 ---
 
-## 🔥 Element Commands
+## Element Commands
 
 ### Activate Element
 **Changes the player's active bending element.**
@@ -22,8 +22,9 @@ Type `/avatar` with no arguments to see available options:
 `/avatar activate <element> [target]`
 
 **Parameters:**
-- `<element>`: fire, water, earth, air
-- `[target]` (optional): Target player (defaults to self)
+- `<element>`: air, water, earth, fire
+- `<target>` (optional): Target player (defaults to self)
 
 **Example:**
-- ```/avatar activate fire```
+- ```
+/avatar activate fire```

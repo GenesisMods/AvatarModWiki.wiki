@@ -8,14 +8,14 @@
 | **PULL** | `S` | Backward directional form |
 | **LEFT** | `A` | Left directional form |
 | **RIGHT** | `D` | Right directional form |
-| **RAISE** | `F` | Upward directional form |
-| **LOWER** | `G` | Downward directional form |
+| **RAISE** | `E` | Upward directional form |
+| **LOWER** | `Q` | Downward directional form |
 | **ROTATE** | `R` | Rotation form |
-| **EXPAND** | `X` | Expansion form |
-| **COMPRESS** | `C` | Compression form |
-| **SPLIT** | `V` | Split form |
-| **COMBINE** | `B` | Combine form |
-| **ARC** | `Left Ctrl` | Arc trajectory form |
+| **EXPAND** | `E` | Expansion form |
+| **COMPRESS** | `Q` | Compression form |
+| **SPLIT** | `S` | Split form |
+| **COMBINE** | `W` | Combine form |
+| **ARC** | `Left Ctrl` | Arc motion form |
 | **SHAPE** | `Left Alt` | Shape manipulation form |
 | **STEP** | Double Tap | Dash/step with directional keys (W/A/S/D/Space) |
 

@@ -15,8 +15,8 @@
 | **COMPRESS** | `Q` | Compression shape form |
 | **SPLIT** | `S` | Split shape form |
 | **COMBINE** | `W` | Combine shape form |
-| **ARC** | `Left Ctrl` | Motion manipulation form |
-| **SHAPE** | `Left Alt` | Shape manipulation form |
+| **ARC** | `Left Ctrl` | Allows to trigger **PUSH, PULL, LEFT, RIGHT, RAISE, LOWER, ROTATE** forms |
+| **SHAPE** | `Left Alt` | Allows to trigger **EXPAND, COMPRESS, SPLIT, COMBINE** forms |
 | **STEP** | Double Tap | Dash with directional keys (W/A/S/D/Space) |
 
 The **ARC** Form is for triggering the motion type forms.

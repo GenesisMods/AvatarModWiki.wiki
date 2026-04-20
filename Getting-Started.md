@@ -9,7 +9,7 @@ Pressing the keybind again will now toggle bending mode on and off, enabling and
 
 ### 🎮 Quick Tips
 
-1. **Becoming a Bender**: Press **Period (.)** to toggle bending and select your element
+1. **Becoming a Bender**: Press **period (.)** to toggle bending and select your element
 2. **Target Selection**: Press **Tab** while looking at blocks or entities to select them to bend (for certain skills)
 3. **Multiple Keys**: Some skills require chaining two form inputs in sequence
 4. **Resources**: Water and Earth skills may require setting up resources first (Water Ring, Earth Block)

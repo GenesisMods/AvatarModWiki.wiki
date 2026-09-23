@@ -4,19 +4,24 @@
 
 ### Earth Block
 **Description**: Raise earth blocks from the ground to form a defensive structure. Can hold up to 3 blocks at once.
-- **Form Path**: `BLOCK` → Press `Right Mouse Click`
+- **Form Path**: `RAISE` → Press `LCtrl + E`
 
 ### Earth Wall
 **Description**: Create a 3×3 wall of earth blocks for defense.
-- **Form Path**: `RAISE` → Press `LCtrl + F`
+- **Form Path**: `EXPAND` → Press `LAlt + E`
 
 ### Earth Smash
 **Description**: Perform a ground slam that creates an expanding shockwave of earth blocks in all directions.
-- **Form Path**: `EXPAND` → Press or hold `LAlt + X`
+- **Form Path**: `LOWER` → Press or hold `LCtrl + Q`
 
 ### Earth Toss
 **Description**: Propel held earth blocks at enemies at high speed.
-- **Form Path**: `STRIKE` → Press `Left Mouse Click` (while holding blocks)
+- **Form Path**: `STRIKE` → Press `Left Mouse Click`
+- **Note**: Requires Earth Blocks to be in your selection first
+
+### Earth Control
+**Description**: Kick up then hold earth blocks in the air.
+- **Form Path**: `BLOCK` → Press `Right Mouse Click`
 - **Note**: Requires Earth Blocks to be in your selection first
 
 ### Earth Step

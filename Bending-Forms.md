@@ -19,8 +19,8 @@
 | **SHAPE** | `Left Alt` | Hold to trigger **EXPAND, COMPRESS, SPLIT, COMBINE** forms |
 | **STEP** | Double Tap | Dash with directional keys (W/A/S/D/Space) |
 
-The **ARC** Form is for triggering the motion type forms.
-The **SHAPE** form is for triggering the shape type forms.
+_The **ARC** Form is for triggering the motion type forms._
+_The **SHAPE** form is for triggering the shape type forms._
 
 ### Next Page
 [Bending Skills](https://github.com/MorpheTech/AvatarModWiki/wiki/Bending-Skills)

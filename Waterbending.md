@@ -17,6 +17,11 @@
 - **Form Path**: `BLOCK` → Hold `Right Mouse Click`
 - **Note**: Requires active Water Ring
 
+### Surge
+**Description**: Shove the currently controlled body of water away from you, knocking back nearby enemies.
+- **Form Path**: `PUSH` -> `LeftCtrl` + `W`
+- **Note**: Requires controlled bending material - which is currently just Ring and Shield.
+
 ### Water Step
 **Description**: Dash in any direction on water or land, wrapped in protective water.
 - **Form Path**: `STEP` → Double tap `W/A/S/D` or `Space`

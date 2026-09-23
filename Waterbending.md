@@ -3,7 +3,7 @@
 *Note: Requires an active Water Ring or water source nearby*
 
 ### Water Strike / Water Arc
-**Description**: Launch a curved water projectile that travels in an arc pattern. Requires an active Water Ring.
+**Description**: Launch a curved water projectile that travels in an arc pattern. 
 - **Form Path**: `STRIKE` → Press `Left Mouse Click`
 - **Note**: Consumes water from active Water Ring
 
@@ -13,7 +13,7 @@
 - **Note**: Can be toggled with `COMPRESS` (`LAlt + Q`) to dismiss
 
 ### Water Shield
-**Description**: Activate a protective water barrier around you that blocks incoming damage. Requires an active Water Ring.
+**Description**: Activate a protective water barrier around you that blocks incoming damage.
 - **Form Path**: `BLOCK` → Hold `Right Mouse Click`
 - **Note**: Requires active Water Ring
 

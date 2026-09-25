@@ -10,7 +10,7 @@
 
 ### Flame Stream
 **Description**: Continuously shoot fire projectiles for rapid succession attacks. Requires holding the keys.
-- **Form Path**: `EXPAND` → Press and hold `LAlt + X`
+- **Form Path**: `EXPAND` → Press and hold `LAlt + E`
 
 ### Blazing Rings
 **Description**: Create orbiting rings of fire around the caster that rotate and deal continuous damage.

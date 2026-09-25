@@ -6,7 +6,7 @@
 
 ### Fire Blast
 **Description**: Fire a larger, more powerful blast that travels with gravity.
-- **Form Path**: `COMPRESS` → Press `LAlt + C`
+- **Form Path**: `COMPRESS` → Press `LAlt + Q`
 
 ### Flame Stream
 **Description**: Continuously shoot fire projectiles for rapid succession attacks. Requires holding the keys.

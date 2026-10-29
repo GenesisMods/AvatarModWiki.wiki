@@ -17,7 +17,7 @@ This allows us to keep the keybinds required for bending concise and centered ar
 |---|---|---|
 | **MOTION** | `Left Ctrl` | **PUSH, PULL, LEFT, RIGHT, RAISE, LOWER, ROTATE** forms |
 | **SHAPE** | `Left Alt` | **EXPAND, COMPRESS, SPLIT, COMBINE** forms |
-| **DEFAULT** | None | Directional STEP forms, STRIKE, BLOCK |
+| **DEFAULT** | None | Directional **STEP** forms, **STRIKE, BLOCK** |
 
 ## Default Key Binds Reference
 

@@ -19,3 +19,7 @@
 ### Flame Step
 **Description**: Perform a dashing maneuver in any direction, surrounded by protective flames that nullify fall damage.
 - **Form Path**: `STEP` → Double tap `W/A/S/D` or `Space`
+
+### Fire Deflect
+**Description**: Perform a blocking action to split and defuse the incoming fire of an attacker.
+- **Form Path**: `BLOCK` → Press `Right Click`

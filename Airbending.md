@@ -12,7 +12,7 @@
 **Description**: Fire a directional air projectile that draws enemies toward you.
 - **Form Path**: `PULL` → Press `LCtrl + S`
 
-### Air Step
+### Air Scooter
 **Description**: Dash in any direction wrapped in protective air currents that prevent fall damage.
 - **Form Path**: `STEP` → Double tap `W/A/S/D` or `Space`
 

@@ -2,8 +2,6 @@
 
 All commands are executed with `/avatar`
 
-## 📋 Quick Help
-
 Type `/avatar` with no arguments to see available options:
 - `activate` - Set active bending element
 - `grant` - Give player access to element or skill
@@ -11,11 +9,11 @@ Type `/avatar` with no arguments to see available options:
 - `trigger` - Manually execute forms or skills
 - `reset` - Reset skill data
 - `master` - Master an element or all elements
-- `cycle` - Inspect and manage the Avatar cycle
+- `cycle` - Manage the Avatar cycle
 
 ---
 
-## Switch Element Commands
+## Switch Element Command
 
 ### Activate Element
 **Changes the player's active bending element.**
